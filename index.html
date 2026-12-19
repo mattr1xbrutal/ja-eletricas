@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#09080d">
+<meta name="description" content="J.A Elétricas — serviços elétricos residenciais, prediais e industriais em Jaú e região. Atendimento pelo WhatsApp.">
+<title>J.A Elétricas | Jaú e Região</title>
+<style>
+:root{--bg:#09080d;--panel:#15111c;--purple:#9b4dff;--red:#ef3340;--text:#f8f5fb;--muted:#bdb3c7;--line:rgba(255,255,255,.12)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:Arial,Helvetica,sans-serif;background:radial-gradient(circle at 85% 5%,#30134c 0,transparent 28rem),radial-gradient(circle at 5% 48%,#351017 0,transparent 25rem),var(--bg);color:var(--text);line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:5;background:rgba(9,8,13,.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:.08em}.mark{width:42px;height:42px;display:grid;place-items:center;border-radius:13px;background:linear-gradient(140deg,var(--purple),#59229b 60%,var(--red));font-size:24px}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:.2em}nav{display:flex;gap:24px;color:#ddd3e5;font-size:14px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 19px;border-radius:12px;background:linear-gradient(110deg,var(--purple),#7029bb 60%,var(--red));font-weight:800;box-shadow:0 10px 28px #8c36d333}.btn.secondary{background:transparent;border:1px solid #ffffff3b;box-shadow:none}.hero{padding:90px 0 75px;display:grid;grid-template-columns:1.1fr .9fr;gap:45px;align-items:center}.tag,.kicker{color:#d0aaff;text-transform:uppercase;font-weight:800;letter-spacing:.16em;font-size:12px}.tag{display:inline-block;border:1px solid #9b4dff66;background:#9b4dff17;padding:7px 13px;border-radius:30px}h1{font-size:clamp(43px,6vw,72px);line-height:1.03;letter-spacing:-.055em;margin:22px 0}h1 span{background:linear-gradient(100deg,#c18cff,#ff626b);color:transparent;background-clip:text}.lead{font-size:18px;color:var(--muted);max-width:600px}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.proof{display:flex;flex-wrap:wrap;gap:18px;color:#d1c7d9;font-size:13px;margin-top:27px}.proof span:before{content:"✦";color:#b77aff;margin-right:7px}.hero-art{min-height:370px;border:1px solid var(--line);border-radius:28px;background:linear-gradient(145deg,#9b4dff2b,#ef334018,#ffffff08);display:grid;place-items:center;position:relative;overflow:hidden}.hero-art:before,.hero-art:after{content:"";position:absolute;border:1px solid #ffffff19;border-radius:50%;width:290px;height:290px}.hero-art:after{width:410px;height:410px}.bolt{font-size:150px;color:#e6caff;z-index:1;text-shadow:0 0 40px #9b4dff}.art-label{position:absolute;bottom:22px;left:22px;right:22px;padding:15px;border:1px solid var(--line);border-radius:14px;background:#09080ddf;z-index:2}.art-label small{color:var(--muted)}section{padding:72px 0}.head{max-width:680px;margin-bottom:30px}.head h2{font-size:clamp(30px,4vw,44px);line-height:1.12;letter-spacing:-.04em;margin:10px 0}.head p,.card p,.about p{color:var(--muted)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:linear-gradient(145deg,#ffffff0d,#ffffff04);border:1px solid var(--line);border-radius:19px;padding:25px}.ico{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:#9b4dff26;color:#e0c6ff;font-size:22px;margin-bottom:16px}.card h3{margin-bottom:8px}.card p{font-size:14px}.solar-feature{margin-top:22px;padding:27px;border-radius:22px;border:1px solid #9b4dff66;background:linear-gradient(110deg,#9b4dff25,#ef334414);display:flex;justify-content:space-between;align-items:center;gap:20px}.solar-feature p{color:var(--muted);margin-top:5px}.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:35px;align-items:center}.faith{padding:30px;border-radius:24px;border:1px solid var(--line);background:linear-gradient(145deg,#9b4dff2b,#ef33441a);font-size:clamp(24px,3vw,34px);font-weight:800;line-height:1.2}.faith span{color:#d0aaff}.about p{margin:12px 0}.contact{padding:38px;border-radius:25px;border:1px solid #9b4dff66;background:linear-gradient(110deg,#9b4dff26,#ef334416);display:flex;align-items:center;justify-content:space-between;gap:22px}.contact p{color:var(--muted);margin-top:8px}footer{padding:25px 0;border-top:1px solid var(--line);font-size:12px;color:#978ca1}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.float{position:fixed;right:18px;bottom:18px;background:#25d366;color:#07140b;padding:13px 17px;border-radius:30px;font-weight:900;z-index:9}
+@media(max-width:780px){nav{display:none}.hero{grid-template-columns:1fr;padding:60px 0 45px}.hero-art{min-height:285px}.bolt{font-size:115px}.cards{grid-template-columns:1fr}.about{grid-template-columns:1fr}.solar-feature,.contact{align-items:flex-start;flex-direction:column}section{padding:55px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#inicio"><span class="mark">ϟ</span><span>J.A ELÉTRICAS<small>JAÚ • SP E REGIÃO</small></span></a>
+<nav><a href="#servicos">Serviços</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></nav>
+<a class="btn" href="https://wa.me/5514981184214?text=Ol%C3%A1%2C%20J.A%20El%C3%A9tricas!%20Gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener">WhatsApp ↗</a>
+</div></header>
+<main>
+<div class="wrap hero" id="inicio">
+<div><div class="tag">⚡ Soluções elétricas</div><h1>Energia com<br><span>segurança e confiança.</span></h1>
+<p class="lead">Serviços elétricos residenciais, prediais e industriais em Jaú e região. Atendimento com dedicação, responsabilidade e respeito por cada cliente.</p>
+<div class="actions"><a class="btn" href="https://wa.me/5514981184214?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener">Solicitar orçamento →</a><a class="btn secondary" href="#servicos">Ver serviços</a></div>
+<div class="proof"><span>Jaú e região</span><span>Trabalho em família</span><span>Fé em Deus</span></div></div>
+<div class="hero-art"><div class="bolt">ϟ</div><div class="art-label"><strong>J.A Elétricas</strong><br><small>Residencial • Predial • Industrial</small></div></div>
+</div>
+<section id="servicos"><div class="wrap"><div class="head"><div class="kicker">Áreas de atuação</div><h2>Serviços elétricos para diferentes necessidades.</h2><p>Atendimento em Jaú e região. Entre em contato para explicar o serviço e consultar disponibilidade.</p></div>
+<div class="cards">
+<article class="card"><div class="ico">⌂</div><h3>Elétrica residencial</h3><p>Serviços e manutenção elétrica para casas e residências, com atenção à segurança e ao cuidado com seu lar.</p></article>
+<article class="card"><div class="ico">▦</div><h3>Elétrica predial</h3><p>Serviços elétricos em prédios e áreas comuns, conforme a necessidade de cada instalação.</p></article>
+<article class="card"><div class="ico">⚙</div><h3>Elétrica industrial</h3><p>Atendimento a demandas elétricas industriais. Consulte os serviços disponíveis e a avaliação técnica.</p></article>
+</div>
+<div class="solar-feature"><div><div class="kicker">Serviço especializado</div><h2 style="font-size:28px;margin:7px 0">Técnico em placas solares</h2><p>Conheça a página dedicada aos serviços relacionados a sistemas de energia solar.</p></div><a class="btn" href="energia-solar.html">Conhecer serviço solar ↗</a></div>
+</div></section>
+<section id="sobre"><div class="wrap about">
+<div class="faith">“Com dedicação no trabalho e <span>fé em Deus</span> em cada caminho.”</div>
+<div><div class="kicker">Sobre a J.A Elétricas</div><h2>Compromisso com cada cliente.</h2>
+<p>Jefferson trabalha ao lado do filho, formando uma parceria de trabalho baseada em dedicação, responsabilidade e respeito.</p>
+<p>O objetivo é entender a necessidade de cada cliente e buscar uma solução adequada, com atendimento atencioso do primeiro contato à conclusão do serviço.</p></div>
+</div></section>
+<section id="contato"><div class="wrap"><div class="contact"><div><div class="kicker">Fale com a J.A Elétricas</div><h2 style="margin:8px 0">Vamos conversar sobre seu serviço?</h2><p>Atendimento em Jaú e região.</p><p style="color:white;font-weight:800">+55 (14) 98118-4214</p></div><a class="btn" href="https://wa.me/5514981184214?text=Ol%C3%A1%2C%20Jefferson!%20Gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener">Chamar no WhatsApp ↗</a></div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> J.A Elétricas</span><span>Jaú e região • Com responsabilidade e fé em Deus.</span></div></footer>
+<a class="float" href="https://wa.me/5514981184214?text=Ol%C3%A1%2C%20J.A%20El%C3%A9tricas!" target="_blank" rel="noopener">WhatsApp ↗</a>
+<script>document.getElementById('year').textContent=new Date().getFullYear()</script>
+</body></html>
